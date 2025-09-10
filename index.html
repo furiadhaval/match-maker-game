@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stable Marriage Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>The Stable Marriage Game 👩‍❤️‍💋‍👨</h1>
+        <div class="instructions" id="instructions">
+            <h2>Instructions</h2>
+            <p>Welcome to the Stable Marriage Game!</p>
+            <p>Your goal is to find a **stable matching** between boys and girls. A matching is stable if there are no **rogue couples**.</p>
+            <p>A boy-girl pair (B, G) is a **rogue couple** if both of them prefer each other over their current partners.</p>
+            <p>Here's how to play:</p>
+            <ul>
+                <li>On the left, you'll see a list of boys and their preference lists.</li>
+                <li>On the right, you'll see a list of girls and their preference lists.</li>
+                <li>To make a match, click a boy and then click a girl. A line will appear connecting them.</li>
+                <li>You must match each boy with exactly one girl, and each girl with exactly one boy.</li>
+                <li>Once you have made all the matches, click the **"Check Matching"** button.</li>
+                <li>If your matching is stable, you'll advance to the next level. If not, the rogue couples will be highlighted, and you'll need to try again.</li>
+            </ul>
+            <button id="start-game-button">Start Game</button>
+        </div>
+        
+        <div id="game-interface" style="display: none;">
+            <div class="control-panel">
+                <span id="level-indicator">Level: 1 (n=2)</span>
+                <button id="check-button" disabled>Check Matching</button>
+            </div>
+            <div class="main-content">
+                <div class="column" id="boys-column">
+                    <h2>Boys</h2>
+                </div>
+                <div class="column" id="girls-column">
+                    <h2>Girls</h2>
+                </div>
+                <svg id="match-svg"></svg>
+            </div>
+            <p class="status-message" id="status-message"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
